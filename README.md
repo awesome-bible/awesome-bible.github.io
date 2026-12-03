@@ -25,6 +25,7 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 
 
 ## Apps
+* [CrossVox - Free daily BSB Scripture, worship and devotional listening on iOS and Android; account required, optional AI and creation features have separate paid options](https://crossvox.net/app)
 * [spf.io - Affordable real time captions and translations through AI-human collaboration](https://www.spf.io)
 * [Ceaseless - Personal prayer for everyone on earth](https://www.ceaselessprayer.com)
 ### German
