@@ -8,6 +8,7 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 * [kingjamesbibleonline.org](https://www.kingjamesbibleonline.org/)
 ### Apps
 * [bible.com](https://www.bible.com)
+* [fortunes-bible - the Bible in UNIX `fortune` format](https://github.com/anicholson/fortunes-bible)
 ### Software
 * [logos.com](https://logos.com)
 * [firstverse.org - Search the Bible in plain words, English and Spanish](https://firstverse.org/)
