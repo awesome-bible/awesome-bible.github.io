@@ -10,7 +10,7 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 ### Apps
 * [bible.com](https://www.bible.com)
 * [fortunes-bible - the Bible in UNIX `fortune` format](https://github.com/anicholson/fortunes-bible)
-* [FaithCentral](https://faithcentral.app) - Free Bible study app for Android and web: multiple translations, offline audio Bible, Strong's concordance, commentaries, verse notes, prayer requests, and community.
+* [FaithCentral - Free Bible study app for Android and web: multiple translations, offline audio Bible, Strong's concordance, commentaries, verse notes, prayer requests, and community](https://faithcentral.app) 
 ### Software
 * [logos.com](https://logos.com)
 * [firstverse.org - Search the Bible in plain words, English and Spanish](https://firstverse.org/)
