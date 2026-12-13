@@ -17,6 +17,7 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 ## Websites
 * [yesheis - Sharing faith with others](https://yesheis.com/)
 * [Cielito Lindo Productions - shows the creation through photography](https://cielitolindo.de)
+* [TrustBible - Ask an honest Bible question and read the cited verses for yourself, with a per-verse count you can check](https://trustbible.org/)
 * [Atlas Biblica - a knowledge graph of the bible](https://atlasbiblica.com)
 
 ### German
