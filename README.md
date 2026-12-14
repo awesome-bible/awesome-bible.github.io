@@ -10,7 +10,8 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 ### Apps
 * [bible.com](https://www.bible.com)
 * [fortunes-bible - the Bible in UNIX `fortune` format](https://github.com/anicholson/fortunes-bible)
-* [FaithCentral - Free Bible study app for Android and web: multiple translations, offline audio Bible, Strong's concordance, commentaries, verse notes, prayer requests, and community](https://faithcentral.app) 
+* [FaithCentral - Free Bible study app for Android and web: multiple translations, offline audio Bible, Strong's concordance, commentaries, verse notes, prayer requests, and community](https://faithcentral.app)
+* [FaithWise - Bible reading, prayer list and reading plans, free to start (iPhone, Android)](https://faith-wise.com/go/store?p=w2-awesomebib&act=fw-w2-awesomebib)
 ### Software
 * [logos.com](https://logos.com)
 * [firstverse.org - Search the Bible in plain words, English and Spanish](https://firstverse.org/)
@@ -21,6 +22,7 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 * [Cielito Lindo Productions - shows the creation through photography](https://cielitolindo.de)
 * [TrustBible - Ask an honest Bible question and read the cited verses for yourself, with a per-verse count you can check](https://trustbible.org/)
 * [Atlas Biblica - a knowledge graph of the bible](https://atlasbiblica.com)
+* [Versespin - random Bible verse generator, verse of the day, and reading plans](https://versespin.com)
 
 ### German
 * [das bibelprojekt - Explains the bible trough videos](https://dasbibelprojekt.de/)
@@ -40,6 +42,7 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 * [Bible Energy - bible reading app](https://bibellesebund.ch/index.php/bible-energy.html)
 * [b next - bible reading app for groups](https://bibellesebund.ch/index.php/b-next.html)
 * [bibletunes - podcasts about the bible](http://bibletunes.de)
+* [Pewbook: Android notebook for sermons and Bible study; typed references become tappable offline Bible links](https://play.google.com/store/apps/details?id=com.funfatstudios.faithnotes.christian&referrer=utm_source%3Dawesomebible%26utm_medium%3Dreferral%26utm_campaign%3Dpewbook_launch)
 
 
 ## Radio stations
