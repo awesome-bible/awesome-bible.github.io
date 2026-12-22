@@ -7,6 +7,7 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 * [First Light Community - Explore biblical paintings and the Bible stories behind them, with art guides and Bible reading in English and Chinese](https://vvchen1981-del.github.io/first-light-community/?lang=en#read/JHN/1)
 * [biblegateway.com](http://biblegateway.com/)
 * [kingjamesbibleonline.org](https://www.kingjamesbibleonline.org/)
+* [하루성경 (Haru Bible) - Free Korean Bible: read, listen, copy verses by typing, and explore maps and family trees](https://bibleharu.com/)
 ### Apps
 * [bible.com](https://www.bible.com)
 * [fortunes-bible - the Bible in UNIX `fortune` format](https://github.com/anicholson/fortunes-bible)
