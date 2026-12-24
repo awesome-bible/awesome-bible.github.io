@@ -38,6 +38,7 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 * [spf.io - Affordable real time captions and translations through AI-human collaboration](https://www.spf.io)
 * [Ceaseless - Personal prayer for everyone on earth](https://www.ceaselessprayer.com)
 * [FORGED - a 90-day Bible devotional for men combining one Scripture passage, one practical challenge and quiet prayer](https://getforged.rork.app/)
+* [Holdword - Memorize Bible verses in your own translation, offline, with no account and no ads; KJV, WEB and BSB built in (iPhone, iPad, Android; free up to 15 verses, then one payment)](https://getholdword.com)
 ### German
 * [Bible Energy - bible reading app](https://bibellesebund.ch/index.php/bible-energy.html)
 * [b next - bible reading app for groups](https://bibellesebund.ch/index.php/b-next.html)
