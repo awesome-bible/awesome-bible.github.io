@@ -23,6 +23,7 @@ Feel free to add content via the github-project (<a href="https://github.com/awe
 * [TrustBible - Ask an honest Bible question and read the cited verses for yourself, with a per-verse count you can check](https://trustbible.org/)
 * [Atlas Biblica - a knowledge graph of the bible](https://atlasbiblica.com)
 * [Versespin - random Bible verse generator, verse of the day, and reading plans](https://versespin.com)
+* [Eastern Fathers Search - Search the Eastern Church Fathers in public-domain English translations, with a citation for every passage](https://eastern-fathers-search.gparampil.workers.dev/)
 
 ### German
 * [das bibelprojekt - Explains the bible trough videos](https://dasbibelprojekt.de/)
